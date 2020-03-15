@@ -16,7 +16,7 @@ To use FindTBB in your CMake project, the first step is to setup your CMake proj
 3. Call ```find_package``` in your ```CMakeLists.txt``` file to find TBB header files and libraries. For example, a simple code might be,
 
     ```CMake
-    find_packackage(TBB)
+    find_package(TBB)
     ```
 4. Build your executable or library with TBB, again in your ```CMakeLists.txt file,
 
